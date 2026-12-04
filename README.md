@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Ubuntu&size=21&pause=1000&color=AA82D9&random=false&width=435&lines=Hi+there%2C+I'm+Bia+!+%F0%9F%91%BD+;I+work+as+a+Software+Engineer+in+Brazil+%F0%9F%87%A7%F0%9F%87%B7;You+can+find+my+contact+info+below+%E2%AC%87%EF%B8%8F)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Sniglet&size=21&duration=4500&pause=1000&color=AA82D9&vCenter=true&width=435&lines=Hi+There%2C+I'm+Bianca+%F0%9F%92%96;I'm+a+Brazilian+Software+Engineer+%F0%9F%87%A7%F0%9F%87%B7;You+can+find+my+contact+info+below+%E2%AC%87%EF%B8%8F;%23protectthedolls+%F0%9F%8F%B3%EF%B8%8F%E2%80%8D%E2%9A%A7%EF%B8%8F)](https://git.io/typing-svg)
 
 I'm Bia - i'm a Software Engineer and 3D Artist. I'm interested in software development, game programming and 3D modeling. I work on random projects on my free time, a lot involving WebGL technologies. 
 
